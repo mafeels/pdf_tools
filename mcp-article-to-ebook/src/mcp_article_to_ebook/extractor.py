@@ -221,7 +221,7 @@ def extract_web_article(
         json_dst = resolve_path(output_json_path)
     else:
         slug = re.sub(r"[^a-zA-Z0-9_-]+", "_", urllib.parse.urlparse(url).path.strip("/").split("/")[-1] or "article")
-        json_dst = Path("/tmp/mcp_article_publisher") / f"{slug}.json"
+        json_dst = Path("/tmp/mcp_article_to_ebook") / f"{slug}.json"
     json_dst.parent.mkdir(parents=True, exist_ok=True)
     assets_dir = json_dst.parent / f"{json_dst.stem}_assets"
     assets_dir.mkdir(parents=True, exist_ok=True)

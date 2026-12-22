@@ -1,4 +1,4 @@
-﻿# Kindle / Calibre / PDF MCPs
+# Kindle / Calibre / PDF MCPs
 
 🇧🇷 Português | [🇬🇧 English](#english)
 
@@ -9,7 +9,7 @@ Servidores MCP para converter PDF → EPUB/Kindle, auditar e limpar EPUBs, geren
 | `mcp-pdf-kindle` | `pdf-kindle-adapter` | tesseract |
 | `mcp-calibre` | `calibre-library` | Calibre CLI |
 | `mcp-book-cover` | `book-cover` | Libs do WeasyPrint (Cairo/Pango) |
-| `mcp-article-publisher` | `article-publisher` | Libs do WeasyPrint |
+| `mcp-article-to-ebook` | `article-to-ebook` | Libs do WeasyPrint |
 | `mcp-pdf-toolbox` | `pdf-toolbox` | nenhuma (Python ≥ 3.11) |
 
 `skills/` contém skills opcionais para agentes (fluxos de trabalho).
@@ -42,7 +42,7 @@ MCP servers for PDF → EPUB/Kindle conversion, EPUB audit/cleanup, Calibre libr
 | `mcp-pdf-kindle` | `pdf-kindle-adapter` | tesseract |
 | `mcp-calibre` | `calibre-library` | Calibre CLI |
 | `mcp-book-cover` | `book-cover` | WeasyPrint libs (Cairo/Pango) |
-| `mcp-article-publisher` | `article-publisher` | WeasyPrint libs |
+| `mcp-article-to-ebook` | `article-to-ebook` | WeasyPrint libs |
 | `mcp-pdf-toolbox` | `pdf-toolbox` | none (Python ≥ 3.11) |
 
 `skills/` holds optional agent skills (workflows).

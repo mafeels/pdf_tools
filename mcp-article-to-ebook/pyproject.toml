@@ -3,7 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "mcp-article-publisher"
+name = "mcp-article-to-ebook"
 version = "0.1.0"
 description = "MCP server to extract structured web articles, render publication-grade editorial PDFs and Kindle EPUBs, and run 5% stratified quality audits at every stage."
 requires-python = ">=3.11"

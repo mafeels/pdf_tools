@@ -1,9 +1,9 @@
-﻿{
+{
   "mcpServers": {
     "pdf-kindle-adapter": { "command": "/path/to/venv-pdf-kindle/bin/python", "args": ["-m", "mcp_pdf_kindle.server"] },
     "calibre-library": { "command": "/path/to/venv-calibre/bin/python", "args": ["-m", "mcp_calibre.server"], "env": { "CALIBRE_LIBRARY_PATH": "/path/to/Calibre Library" } },
     "book-cover": { "command": "/path/to/venv-book-cover/bin/python", "args": ["-m", "mcp_book_cover.server"], "env": { "CALIBRE_LIBRARY_PATH": "/path/to/Calibre Library" } },
-    "article-publisher": { "command": "/path/to/venv-article-publisher/bin/python", "args": ["-m", "mcp_article_publisher.server"] },
+    "article-to-ebook": { "command": "/path/to/venv-article-to-ebook/bin/python", "args": ["-m", "mcp_article_to_ebook.server"] },
     "pdf-toolbox": { "command": "/path/to/venv-pdf-toolbox/bin/python", "args": ["/path/to/kindle-calibre-mcps/mcp-pdf-toolbox/server.py"] }
   }
 }

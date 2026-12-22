@@ -592,7 +592,7 @@ def render_kindle_epub(
     title = meta.get("title") or dst_epub.stem
 
     book = epub.EpubBook()
-    book.set_identifier(f"article-publisher-{dst_epub.stem}")
+    book.set_identifier(f"article-to-ebook-{dst_epub.stem}")
     book.set_title(title)
     book.set_language("pt-BR")
     if meta.get("authors"):
@@ -677,7 +677,7 @@ def url_to_editorial_bundle(
     out_dir = resolve_path(output_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     safe_base = re.sub(r"[^a-zA-Z0-9_-]+", "_", base_name).strip("_") or "artigo"
-    json_path = Path("/tmp/mcp_article_publisher") / f"{safe_base}.json"
+    json_path = Path("/tmp/mcp_article_to_ebook") / f"{safe_base}.json"
 
     s1 = extract_web_article(
         url=url,

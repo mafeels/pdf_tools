@@ -1,4 +1,4 @@
-"""MCP server entrypoint for article-publisher."""
+"""MCP server entrypoint for article-to-ebook."""
 
 from __future__ import annotations
 
@@ -19,7 +19,7 @@ from .publisher import (
     url_to_editorial_bundle as _url_to_editorial_bundle,
 )
 
-mcp = MCPServer("article-publisher")
+mcp = MCPServer("article-to-ebook")
 
 
 def _json_result(payload: Any) -> CallToolResult:

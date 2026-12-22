@@ -1,11 +1,11 @@
-"""End-to-end offline test for mcp-article-publisher."""
+"""End-to-end offline test for mcp-article-to-ebook."""
 
 from __future__ import annotations
 
 from pathlib import Path
 
-from mcp_article_publisher.extractor import extract_web_article
-from mcp_article_publisher.publisher import render_editorial_pdf, render_kindle_epub
+from mcp_article_to_ebook.extractor import extract_web_article
+from mcp_article_to_ebook.publisher import render_editorial_pdf, render_kindle_epub
 
 
 SAMPLE_HTML = """<!DOCTYPE html>
@@ -58,7 +58,7 @@ def test_extract_pdf_epub_pipeline(tmp_path: Path) -> None:
 
 if __name__ == "__main__":
     import tempfile
-    from mcp_article_publisher import server
+    from mcp_article_to_ebook import server
 
     test_extract_pdf_epub_pipeline(Path(tempfile.mkdtemp()))
     tools = list(server.mcp._tool_manager._tools.keys()) if hasattr(server.mcp, "_tool_manager") else ["loaded OK"]

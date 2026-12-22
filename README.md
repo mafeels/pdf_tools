@@ -2,7 +2,7 @@
 
 🇧🇷 Português | [🇬🇧 English](#english)
 
-Servidores MCP para converter PDF → EPUB/Kindle, auditar e limpar EPUBs, gerenciar a biblioteca Calibre e a sincronização USB com o Kindle, gerar capas, publicar artigos da web e manipular PDFs.
+Servidores MCP para converter PDF → EPUB/Kindle, auditar e limpar EPUBs, gerenciar a biblioteca Calibre e a sincronização USB com o Kindle, gerar capas, extrair artigos da web e manipular PDFs.
 
 | Pasta | Nome do servidor | Dependências do sistema |
 |---|---|---|
@@ -35,7 +35,7 @@ Tag padrão de sincronização com o Kindle: `kindle-sync`.
 <a name="english"></a>
 # Kindle / Calibre / PDF MCPs (English)
 
-MCP servers for PDF → EPUB/Kindle conversion, EPUB audit/cleanup, Calibre library & Kindle USB sync, book covers, web-article publishing and PDF utilities.
+MCP servers for PDF → EPUB/Kindle conversion, EPUB audit/cleanup, Calibre library & Kindle USB sync, book covers, web-article extraction and PDF utilities.
 
 | Folder | Server name | System deps |
 |---|---|---|
